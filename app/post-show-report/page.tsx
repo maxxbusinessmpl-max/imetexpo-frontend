@@ -142,8 +142,8 @@ const sendSizes = ["Up to 100 sqm", "100-200 sqm", "200-500 sqm", "500+ sqm"];
 const hearAboutOptions = ["Google", "LinkedIn", "Email", "Word of Mouth", "Conference", "Other"];
 
 const statsData = [
-  { value: "10,000+", label: "Visitors" },
-  { value: "150+", label: "Exhibitors" },
+  { value: "15,000+ Expected", label: "Visitors" },
+  { value: "150+ Expected Expected", label: "Exhibitors" },
   { value: "20+", label: "Countries" },
   { value: "1st", label: "Edition" },
 ];

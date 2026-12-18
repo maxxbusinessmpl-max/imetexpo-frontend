@@ -8,8 +8,8 @@ import StatsGrid from './StatsGrid';
 const statsData = [
   { number: '1st', label: 'Edition' },
   { number: '10000+', label: 'Visitors' },
-  { number: '150+', label: 'Exhibitors' },
-  { number: '50+', label: 'Speakers' },
+  { number: '150+ Expected Expected', label: 'Exhibitors' },
+  { number: '50+ Expected', label: 'Speakers' },
 ];
 
 export default function AboutSection() {

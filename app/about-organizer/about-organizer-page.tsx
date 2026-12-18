@@ -28,7 +28,7 @@ export default function AboutITEPage() {
 
   const stats = [
     { value: "1 Mil+", label: "Database" },
-    { value: "10,000+", label: "Visitors Per Year" },
+    { value: "15,000+ Expected", label: "Visitors Per Year" },
     { value: "500+", label: "Exhibitors Per Year" },
     { value: "1,700+", label: "Media in Attendance" },
     { value: "10", label: "Events" },

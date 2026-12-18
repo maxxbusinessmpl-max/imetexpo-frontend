@@ -1,6 +1,6 @@
 const statsData = [
-  { value: "10,000+", label: "Trade Visitors" },
-  { value: "150+", label: "Exhibitors" },
+  { value: "15,000+ Expected", label: "Trade Visitors" },
+  { value: "150+ Expected Expected", label: "Exhibitors" },
   { value: "20+", label: "Visiting Countries" },
   { value: "1st", label: "Edition" },
 ];
@@ -18,7 +18,7 @@ export default function ExhibitorContent() {
         <p className="text-lg sm:text-xl text-gray-800 font-bold">INDIAMET Expo 2027 is the leading platform to:</p>
         <ul className="space-y-3">
           {[
-            "Connect with decision-makers from 20+ countries and across India",
+            "Connect with decision-makers from 15+ countries and across India",
             "Launch new metrology products to buyers actively sourcing precision equipment",
             "Build relationships with procurement heads, plant managers, and quality engineers",
             "Grow your market presence in India's booming precision engineering and manufacturing hub",

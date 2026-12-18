@@ -18,8 +18,8 @@ export default function BrochureContent() {
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-[#f5f5f5] border border-gray-100 p-6 rounded-sm shadow-sm">
         {[
-          { value: "10,000+", label: "Visitors" },
-          { value: "150+", label: "Exhibitors" },
+          { value: "15,000+ Expected", label: "Visitors" },
+          { value: "150+ Expected Expected", label: "Exhibitors" },
           { value: "20+", label: "Countries" },
           { value: "1st", label: "Edition" },
         ].map((item, i) => (
