@@ -177,27 +177,9 @@ export default function ExhibitorLoginPage() {
             </button>
           </form>
 
-          <div className="mt-5 border-t border-white/10 pt-5 sm:mt-6 sm:pt-6">
-            <p className="mb-3 text-center text-xs text-gray-400">Demo Credentials</p>
-            <button
-              type="button"
-              onClick={handleDemoLogin}
-              className="flex w-full flex-col items-center gap-1 text-sm text-gray-300 transition hover:text-white sm:flex-row sm:justify-center sm:gap-2"
-            >
-              <span className="break-all">gopinath2322002@gmail.com</span>
-              <span className="hidden text-white/30 sm:inline">•</span>
-              <span>exe123</span>
-            </button>
-          </div>
+         
 
-          <div className="mt-4 text-center">
-            <p className="text-xs text-gray-400">
-              Don&apos;t have an account?{' '}
-              <Link href="/exhibitor/register" className="text-[#00A1B1] transition hover:text-[#FFD154]">
-                Register as Exhibitor
-              </Link>
-            </p>
-          </div>
+       
         </div>
 
         <p className="mt-5 text-center text-xs text-gray-500 sm:mt-8">
