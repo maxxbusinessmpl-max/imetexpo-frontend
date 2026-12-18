@@ -361,7 +361,7 @@ export const programData: DayProgram[] = [
       },
 
       {
-        time: '16:30 – 17:00',
+        time: '16:30 – 17:30',
         title:
           'Technical Session 9 : Emerging Metrology Technologies & Future Manufacturing',
         description: 'Session Topics:',
