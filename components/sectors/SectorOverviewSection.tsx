@@ -43,11 +43,11 @@ const technologySectors = [
     icon: Compass,
   },
   {
-    title: '3D Measurement, CMM & Optical Metrology',
+    title: '3D Measurement,Optical Metrology',
     description:
       'Three-dimensional measurement technologies make it possible to inspect complex shapes, surface profiles and component geometry. Contact and non-contact systems help manufacturers compare physical parts against engineering requirements and support reverse engineering or inspection workflows.',
     typicalAreas:
-      'CMM measurement technology, 3D scanners, laser measurement systems, optical metrology and 3D inspection software.',
+      '3D scanners, laser measurement systems, optical metrology and 3D inspection software.',
     icon: Scan,
   },
   {
