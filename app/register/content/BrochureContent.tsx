@@ -20,7 +20,7 @@ export default function BrochureContent() {
         {[
           { value: "15,000+ Expected", label: "Visitors" },
           { value: "150+ Expected Expected", label: "Exhibitors" },
-          { value: "20+", label: "Countries" },
+          { value: "15+", label: "Countries" },
           { value: "1st", label: "Edition" },
         ].map((item, i) => (
           <div key={i} className="text-center">
