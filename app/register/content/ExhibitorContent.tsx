@@ -1,7 +1,7 @@
 const statsData = [
-  { value: "15,000+ Expected", label: "Trade Visitors" },
-  { value: "150+ Expected", label: "Exhibitors" },
-  { value: "15+ Expected", label: "Visiting Countries" },
+  { value: "15,000+ ", label: "Trade Visitors" },
+  { value: "150+ ", label: "Exhibitors" },
+  { value: "15+ ", label: "Visiting Countries" },
   { value: "1st", label: "Edition" },
 ];
 

@@ -10,7 +10,7 @@ const HERO_IMAGE = '/images/gmea_awards.webp';
 
 const stats = [
   ['17', 'Award Categories'],
-  ['200+', 'Nominations Expected'],
+  ['200+', 'Nominations '],
   ['250+', 'Industry Leaders'],
   ['25+', 'Expert Jury Members'],
 ];

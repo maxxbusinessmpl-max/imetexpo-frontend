@@ -103,7 +103,7 @@ const termsOfVisitingPageData = {
             <p>&nbsp;</p>
             <p>4. RULES OF CONDUCT</p>
             <p>&nbsp;</p>
-            <p>4.1. Visitors attending IndiaMet2027 are expected to maintain professional behavior at all times.</p>
+            <p>4.1. Visitors attending IndiaMet2027 are  to maintain professional behavior at all times.</p>
             <p>&nbsp;</p>
             <p>4.2. Visitors are not permitted to:</p>
             <p>&nbsp;</p>

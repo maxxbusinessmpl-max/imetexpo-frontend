@@ -81,7 +81,7 @@ export default async function SectorPage({ params }: PageProps) {
   const quickGuideItems = [
     {
       title: "Become an Exhibitor",
-      description: "Connect with 15,000+ Expected metrology industry professionals across 3 days for unparalleled networking opportunities.",
+      description: "Connect with 15,000+  metrology industry professionals across 3 days for unparalleled networking opportunities.",
       buttonText: "Book A Stand",
       buttonLink: "/exhibiting-enquiry",
       image: "/images/mw24_1062_min_91b90d653f.webp"

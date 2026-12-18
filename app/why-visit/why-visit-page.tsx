@@ -34,8 +34,8 @@ export default function WhyVisitPage() {
    */
 
   const stats = [
-    { value: "15,000+ Expected", label: "Expected Visitors" },
-    { value: "150+ Expected", label: "Expected Exhibitors" },
+    { value: "15,000+ ", label: " Visitors" },
+    { value: "150+ ", label: " Exhibitors" },
     { value: "15+", label: "Industry Segments" },
     { value: "25+", label: "Technology Categories" },
   ];

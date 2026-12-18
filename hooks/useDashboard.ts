@@ -21,7 +21,7 @@ export function useDashboard() {
       }
     } catch (err: any) {
       console.error('Dashboard fetch error:', err);
-      setError(err.message || 'An unexpected error occurred');
+      setError(err.message || 'An un error occurred');
     } finally {
       setIsLoading(false);
     }

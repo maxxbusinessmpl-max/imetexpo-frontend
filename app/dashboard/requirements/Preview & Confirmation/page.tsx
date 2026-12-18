@@ -282,7 +282,7 @@ export default function PreviewAndPaymentPage() {
         setError(null);
 
         try {
-            // Transform furniture items to expected format
+            // Transform furniture items to  format
             const furnitureItems = allFormData.furnitureCart.map((item: any) => ({
                 id: item.id,
                 code: item.code || item.id,
