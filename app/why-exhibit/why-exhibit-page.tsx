@@ -146,7 +146,7 @@ export default function WhyExhibitPage() {
                         <p className="text-[10px] sm:text-xs tracking-wider text-[#003A77] font-semibold mt-1 uppercase">Exhibitors</p>
                       </div>
                       <div className="text-center p-2 sm:p-0">
-                        <h3 className="text-2xl sm:text-3xl md:text-4xl font-bebas text-[#00A1B1] font-bold">50+ Expected</h3>
+                        <h3 className="text-2xl sm:text-3xl md:text-4xl font-bebas text-[#00A1B1] font-bold">30+ Expected</h3>
                         <p className="text-[10px] sm:text-xs tracking-wider text-[#003A77] font-semibold mt-1 uppercase">Speakers</p>
                       </div>
                     </div>

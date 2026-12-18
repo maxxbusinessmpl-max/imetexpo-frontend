@@ -44,7 +44,7 @@ const DEFAULT_SECTIONS: ManualSection[] = [
   {
     id: '1',
     title: "Welcome to IndiaMet 2027 - India's Dedicated Industrial Metrology Exhibition And Summit",
-    content: 'Welcome to IndiaMet 2027 - India\'s Dedicated Industrial Metrology Exhibition And Summit. This manual contains important information for all exhibitors. Please read all sections carefully to ensure a smooth and successful exhibition experience.\n\nKey Highlights:\n• Over 200+ exhibitors from 15+ countries\n• 15,000+ Expected expected trade visitors\n• Dedicated precision metrology, CMM, 3D scanning & quality testing zones\n• 3 days of high-value B2B networking and technical conferences',
+    content: 'Welcome to IndiaMet 2027 - India\'s Dedicated Industrial Metrology Exhibition And Summit. This manual contains important information for all exhibitors. Please read all sections carefully to ensure a smooth and successful exhibition experience.\n\nKey Highlights:\n• Over 150+ exhibitors from 15+ countries\n• 15,000+ Expected expected trade visitors\n• Dedicated precision metrology, CMM, 3D scanning & quality testing zones\n• 3 days of high-value B2B networking and technical conferences',
     category: 'general'
   },
   {
