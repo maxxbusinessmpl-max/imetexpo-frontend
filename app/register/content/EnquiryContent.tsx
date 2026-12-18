@@ -23,7 +23,7 @@ export default function EnquiryContent() {
         <h3 className="font-bebas text-2xl text-[#003A77] mb-4">Why Visit?</h3>
         <ul className="space-y-3">
           {[
-            "Meet 150+ Expected Expected leading metrology manufacturers and suppliers",
+            "Meet 150+ Expected leading metrology manufacturers and suppliers",
             "Discover the latest metrology manufacturing technologies",
             "Network with industry experts and decision-makers",
             "Explore innovative solutions for metrology production",

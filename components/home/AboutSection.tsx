@@ -8,7 +8,7 @@ import StatsGrid from './StatsGrid';
 const statsData = [
   { number: '1st', label: 'Edition' },
   { number: '10000+', label: 'Visitors' },
-  { number: '150+ Expected Expected', label: 'Exhibitors' },
+  { number: '150+ Expected', label: 'Exhibitors' },
   { number: '30+ Expected', label: 'Speakers' },
 ];
 

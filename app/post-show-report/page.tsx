@@ -143,7 +143,7 @@ const hearAboutOptions = ["Google", "LinkedIn", "Email", "Word of Mouth", "Confe
 
 const statsData = [
   { value: "15,000+ Expected", label: "Visitors" },
-  { value: "150+ Expected Expected", label: "Exhibitors" },
+  { value: "150+ Expected", label: "Exhibitors" },
   { value: "15+", label: "Countries" },
   { value: "1st", label: "Edition" },
 ];
