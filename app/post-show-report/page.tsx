@@ -138,7 +138,7 @@ const countries = [
   "Turkmenistan", "United Kingdom", "United States", "Uzbekistan"
 ];
 
-const sendSizes = ["Up to 100 sqm", "100-200 sqm", "200-500 sqm", "500+ sqm"];
+const sendSizes = ["Up to 100 sqm", "100-200 sqm", "200-500 sqm", "250+ sqm"];
 const hearAboutOptions = ["Google", "LinkedIn", "Email", "Word of Mouth", "Conference", "Other"];
 
 const statsData = [

@@ -166,7 +166,7 @@ export default function BecameDelegatePage() {
               </h3>
               <div className="grid grid-cols-2 gap-x-10 gap-y-10">
                 {[
-                  ['500+', 'Industry Professionals'],
+                  ['250+', 'Industry Professionals'],
                   ['30+', 'Expert Speakers'],
                   ['3', 'Networking Events'],
                   ['20+', 'Hours of Content'],

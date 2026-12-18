@@ -32,7 +32,7 @@ export default function SponsorContent() {
           <p className="text-sm text-gray-600">Speakers</p>
         </div>
         <div className="bg-[#f5f5f5] p-4 rounded-xl text-center">
-          <p className="text-3xl font-bold text-[#00A1B1] font-bebas">500+</p>
+          <p className="text-3xl font-bold text-[#00A1B1] font-bebas">250+</p>
           <p className="text-sm text-gray-600">Delegates</p>
         </div>
         <div className="bg-[#f5f5f5] p-4 rounded-xl text-center">
